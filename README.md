@@ -1,7 +1,19 @@
 # K3 surfaces, Kummer surfaces and involutions of the Fermat quartic
 
 Computer checks for the paper *Enriques and Kummer Surfaces Arising from K3 Involutions*
-by Deep Bhattacharjee and Pallab Nandi (Preprints.org 202602.0098, revised version).
+by Deep Bhattacharjee and Pallab Nandi (Preprints.org 202602.0098, version 2).
+
+## Authors
+
+* **Deep Bhattacharjee** (corresponding author), ORCID [0000-0003-0466-750X](https://orcid.org/0000-0003-0466-750X).
+  Formerly, Electro-Gravitational Space Propulsion Laboratory (EGSPL), Bhubaneswar, India;
+  formerly, University of Calcutta (Heramba Chandra College), Kolkata, India.
+* **Pallab Nandi**, Scientist-B, Solid State Physics Laboratory (SSPL),
+  Defence Research and Development Organisation (DRDO), Delhi, India;
+  formerly, Indian Institute of Science Education and Research (IISER) Kolkata, India.
+
+The classification of dyon charge orbits behind Theorem F (Theorem 9.1 of the paper) is due to
+Deep Bhattacharjee and Catherine Demetriades and is credited to her in the paper.
 
 All computations are exact (SymPy rational and cyclotomic arithmetic, integer lattices).
 Requirements: Python 3, SymPy 1.14, NetworkX 3 (for `disjoint_lines.py`).
