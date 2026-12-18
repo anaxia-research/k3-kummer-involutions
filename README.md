@@ -1,7 +1,7 @@
 # K3 surfaces, Kummer surfaces and involutions of the Fermat quartic
 
 Computer checks for the paper *Enriques and Kummer Surfaces Arising from K3 Involutions*
-by Deep Bhattacharjee and Pallab Nandi (Preprints.org 202602.0098, revised version).
+by Deep Bhattacharjee, Pallab Nandi and Catherine Demetriades (Preprints.org 202602.0098, revised version).
 
 All computations are exact (SymPy rational and cyclotomic arithmetic, integer lattices).
 Requirements: Python 3, SymPy 1.14, NetworkX 3 (for `disjoint_lines.py`).
@@ -15,6 +15,7 @@ Requirements: Python 3, SymPy 1.14, NetworkX 3 (for `disjoint_lines.py`).
 | `code/fibrations.py` | j-invariants and invariants I, J of the elliptic fibrations on the quotients | isotrivial fibration, remark |
 | `code/horikawa_smooth.py` | smoothness of the branch curve in the Horikawa example | Horikawa example |
 | `code/disjoint_lines.py` | sets of pairwise disjoint lines: maximum 12 (128 sets, none with sum in 2·NS); 64,332 sets of 8, of which 156 are even eights | Theorem E |
+| `code/attractor_orbits.py` | orbits of the orientation-preserving isometries of diag(8,8), diag(4,4), diag(4,16), diag(16,16) on their index-r sublattices, r ≤ 8 (dyon charge orbits whose attractor K3 is X₄ or one of its Kummer quotients) | Theorem F |
 
 Run, for example, `python3 code/disjoint_lines.py`. Outputs are in `logs/`.
 
@@ -24,6 +25,7 @@ Run, for example, `python3 code/disjoint_lines.py`. Outputs are in `logs/`.
 * NS(X₄) is spanned by the 48 lines, discriminant −64, T(X₄) = diag(8, 8), X₄ ≅ Km(E_i × E_2i).
 * Symplectic quotients: Km(E_i × E_i), Km(E_2i × E_2i), Km(E_i × E_4i).
 * At most 12 lines are pairwise disjoint; 156 even eights of lines.
+* Torsion-r dyon orbits with attractor K3 = X₄: (σ₁(r) + Σ_{d|r} χ₋₄(d))/2 = 1, 2, 2, 4, 4, 6, 4, 8 for r = 1..8.
 
 ## Licence
 
