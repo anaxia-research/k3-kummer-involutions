@@ -1,0 +1,12 @@
+X_4 = Km(E_i x E_2i), T=diag(8,8)  g= (4, 0, 4)  proper automorphs: 4
+   r: number of orbits (Delta = r^2 * 64 )
+    [(1, 1), (2, 2), (3, 2), (4, 4), (5, 4), (6, 6), (7, 4), (8, 8)]
+Km(E_i x E_i), T=diag(4,4)  g= (2, 0, 2)  proper automorphs: 4
+   r: number of orbits (Delta = r^2 * 16 )
+    [(1, 1), (2, 2), (3, 2), (4, 4), (5, 4), (6, 6), (7, 4), (8, 8)]
+Km(E_2i x E_2i), T=diag(4,16)  g= (2, 0, 8)  proper automorphs: 2
+   r: number of orbits (Delta = r^2 * 64 )
+    [(1, 1), (2, 3), (3, 4), (4, 7), (5, 6), (6, 12), (7, 8), (8, 15)]
+Km(E_i x E_4i), T=diag(16,16)  g= (8, 0, 8)  proper automorphs: 4
+   r: number of orbits (Delta = r^2 * 256 )
+    [(1, 1), (2, 2), (3, 2), (4, 4), (5, 4), (6, 6), (7, 4), (8, 8)]

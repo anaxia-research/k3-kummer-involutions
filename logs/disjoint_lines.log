@@ -1,0 +1,8 @@
+max number of pairwise disjoint lines: 12
+number of maximal sets of that size: 128
+their sums divisible by 2 in NS: 0
+example: [0, 5, 10, 15, 17, 20, 27, 30, 32, 39, 42, 45]
+sets of 8 disjoint lines: 64332
+of which even eights: 156
+pairing types of 16-sets: Counter({((0, 4), (1, 4), (2, 4)): 128})
+pairing types of even eights: Counter({((0, 2), (1, 2), (2, 4)): 32, ((0, 2), (1, 4), (2, 2)): 32, ((0, 4), (1, 2), (2, 2)): 32, ((0, 4), (1, 4)): 20, ((1, 4), (2, 4)): 20, ((0, 4), (2, 4)): 20})
