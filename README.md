@@ -1,7 +1,7 @@
 # K3 surfaces, Kummer surfaces and involutions of the Fermat quartic
 
 Computer checks for the paper *Enriques and Kummer Surfaces Arising from K3 Involutions*
-by Deep Bhattacharjee, Pallab Nandi and Catherine Demetriades (Preprints.org 202602.0098, revised version).
+by Deep Bhattacharjee and Pallab Nandi (Preprints.org 202602.0098, revised version).
 
 All computations are exact (SymPy rational and cyclotomic arithmetic, integer lattices).
 Requirements: Python 3, SymPy 1.14, NetworkX 3 (for `disjoint_lines.py`).
