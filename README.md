@@ -1,6 +1,6 @@
-# K3 surfaces, Kummer surfaces and involutions of the Fermat quartic
+# Kummer and Enriques quotients of singular K3 surfaces
 
-Computer checks for the paper *Enriques and Kummer Surfaces Arising from K3 Involutions*
+Computer checks for the paper *Kummer and Enriques Quotients of Singular K3 Surfaces*
 by Deep Bhattacharjee and Pallab Nandi (Preprints.org 202602.0098, version 2).
 
 ## Authors
