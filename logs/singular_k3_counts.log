@@ -1,0 +1,5 @@
+X=     1000 classes=        5300 pi/18 X^1.5=        5519.2 ratio=0.960281  Kummer=        633 K/total=0.119434  noEnriques(odd)=        696 O/total=0.131321  Enriques=       4601 E/total=0.868113
+X=    10000 classes=      172169 pi/18 X^1.5=      174532.9 ratio=0.986456  Kummer=      21246 K/total=0.123402  noEnriques(odd)=      21852 O/total=0.126922  Enriques=     150314 E/total=0.873061
+X=   100000 classes=     5494627 pi/18 X^1.5=     5519215.7 ratio=0.995545  Kummer=     683796 K/total=0.124448  noEnriques(odd)=     689953 O/total=0.125569  Enriques=    4804671 E/total=0.874431
+X=  1000000 classes=   174284911 pi/18 X^1.5=   174532925.2 ratio=0.998579  Kummer=   21754853 K/total=0.124824  noEnriques(odd)=   21816974 O/total=0.125180  Enriques=  152467934 E/total=0.874820
+X= 10000000 classes=  5516718037 pi/18 X^1.5=  5519215703.2 ratio=0.999547  Kummer=  689279406 K/total=0.124944  noEnriques(odd)=  689902144 O/total=0.125057  Enriques= 4826815890 E/total=0.874943
